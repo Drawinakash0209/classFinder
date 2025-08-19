@@ -25,7 +25,7 @@ public class Class {
 	private String title;
 	private String subject;
 	private String grade;
-	private String locaation;
+	private String location;
 	private String timeAndDays;
 	
 	private double price;
